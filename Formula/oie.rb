@@ -3,9 +3,9 @@ require "open3"
 class Oie < Formula
   desc "Desktop messenger for XMPP accounts"
   homepage "https://github.com/araihu/oie"
-  url "https://github.com/araihu/oie/releases/download/v0.0.1-rc.60/oie_v0.0.1-rc.60_linux_amd64.tar.gz"
-  version "0.0.1-rc.60"
-  sha256 "0388c8daaf128206b5a18de18d6236a85a1e7282538ca612e8b0baf340ffe1d6"
+  url "https://github.com/araihu/oie/releases/download/v0.0.1-rc.61/oie_v0.0.1-rc.61_linux_amd64.tar.gz"
+  version "0.0.1-rc.61"
+  sha256 "0fff8aeb7cc0eb145bdacbddca1c43dc64022c6b19f66f9a67abe7db69b9dd04"
   license "GPL-3.0-only"
 
   depends_on arch: :x86_64
