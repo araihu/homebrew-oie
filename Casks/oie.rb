@@ -1,6 +1,6 @@
 cask "oie" do
-  version "0.0.1-rc.67"
-  sha256 "be590dd7fd20fa424bcbce55462af352efa27c298a3e09d4ecaa620434f29642"
+  version "0.0.1-rc.68"
+  sha256 "2ecc5798bcf4a87bff04be6489d8b340aa33e18d81ea319177786535d2d81b8a"
 
   url "https://github.com/araihu/oie/releases/download/v#{version}/oie_v#{version}_darwin_arm64.tar.gz"
   name "Oiê"
